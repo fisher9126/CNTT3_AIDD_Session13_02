@@ -1,0 +1,7 @@
+#1 (2MB body): 201 {"ok":true}
+#2 (weeks=100): 400 {"error":"Số tuần lặp phải là số nguyên từ 2 đến 12"}
+#3 (SQLi ?owner=): 200 []
+#4 (cancel Ha booking id=3): 200 {"ok":true,"id":3,"status":"cancelled","cancelledIds":[3]}
+#6 (past date 2020-01-01): 201 {"ok":true}
+#7 (cancel already cancelled id=3): 200 {"ok":true,"id":3,"status":"cancelled","cancelledIds":[]}
+#8 (roomId=9999): 400 {"error":"Thông tin chưa hợp lệ"}
